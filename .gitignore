@@ -1,0 +1,17 @@
+# Puzzle inputs - Advent of Code asks not to publish them
+*_input.txt
+input*.txt
+
+# Windows / OneDrive
+*.lnk
+$null
+desktop.ini
+Thumbs.db
+~$*
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.env
